@@ -33,7 +33,7 @@ jobs:
       - name: Trim geosite.dat (category-ru only)
         run: |
           ./geoview -type geosite -action convert -input geosite_full.dat \
-            -list category-ru -format geosite -output geosite.dat
+            -list category-ru,ru-blocked-all -format geosite -output geosite.dat
 
       - name: Sanity check
         run: |

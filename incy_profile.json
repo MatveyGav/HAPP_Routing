@@ -1,5 +1,5 @@
 {
-  "Name": "Test",
+  "Name": "Всё, кроме RU",
   "GlobalProxy": "true",
   "RouteOrder": "block-direct-proxy",
   "RemoteDNSType": "DoU",
@@ -8,21 +8,25 @@
   "DomesticDNSType": "DoU",
   "DomesticDNSDomain": "https://dns.google/dns-query",
   "DomesticDNSIP": "8.8.8.8",
-  "Geoipurl": "https://raw.githubusercontent.com/MatveyGav/HAPP_Routing/main/geosite.dat",
-  "Geositeurl": "",
+  "Geoipurl": "https://raw.githubusercontent.com/MatveyGav/HAPP_Routing/main/geoip.dat",
+  "Geositeurl": "https://raw.githubusercontent.com/MatveyGav/HAPP_Routing/main/geosite.dat",
   "LastUpdated": "1795523609",
   "DnsHosts": {
     "cloudflare-dns.com": "1.1.1.1",
     "dns.google": "8.8.8.8"
   },
-  "DirectSites": [],
+  "DirectSites": [
+    "geosite:CATEGORY-RU"
+  ],
   "DirectIp": [
     "10.0.0.0/8",
     "172.16.0.0/12",
     "192.168.0.0/16",
     "169.254.0.0/16",
     "224.0.0.0/4",
-    "255.255.255.255"
+    "255.255.255.255",
+    "geoip:RU",
+    "geoip:PRIVATE"
   ],
   "ProxySites": [],
   "ProxyIp": [],
